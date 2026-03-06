@@ -1,4 +1,4 @@
-# ⚡ Activer le mode Performances Optimales caché dans Windows 11 par Microsoft
+## ⚡ Activer le mode "Performances Optimales" caché dans Windows 11
 
 ### Saviez-vous que Windows cache un mode d'alimentation encore plus puissant que le mode **« Performances élevées »** ? 
 ---
